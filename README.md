@@ -18,7 +18,7 @@ An open-source trip computer for campers, conceived and created by me: reads the
 → https://github.com/emanuele-tarchi-it/smart-camper-black-box
 
 ### JS8 Field Dashboard
-A read-only JS8Call dashboard for Raspberry Pi field and remote amateur radio stations (callsign IU5SIH). Built for simple keyboard activity from a park or a summit, proven with real decoded data.
+A read-only JS8Call dashboard for Raspberry Pi field and remote amateur radio stations (callsign IU5SIH), tested on Raspberry Pi 4; real RF decoding not yet tested. Built for simple keyboard activity from a park or a summit.
 → https://github.com/emanuele-tarchi-it/js8-field-dashboard
 
 ### GRC portfolio — Aetheris Therapeutics (simulated case study)
