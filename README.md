@@ -9,7 +9,7 @@ One thread runs through everything I build: **governance first**. Privacy by des
 - ISO/IEC 27001:2022 Lead Auditor
 - ISC2 Certified in Cybersecurity (CC)
 - Google Cybersecurity Professional
-- Currently studying: ISO/IEC 42001 (AI management systems) Lead Auditor
+- ISO/IEC 42001:2023 Lead Auditor (Mastermind Assurance, issued Dec 2026)
 
 ## Selected projects
 
